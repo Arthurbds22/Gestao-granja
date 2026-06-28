@@ -97,26 +97,6 @@ export const Sidebar: React.FC = () => {
             <X className="h-5 w-5" />
           </button>
         </div>
-
-        {/* Current Active User Info */}
-        <div className="p-5 border-b border-neutral-100 bg-neutral-50/50">
-          <div className="flex items-center space-x-3">
-            <div className="flex-shrink-0 h-10 w-10 rounded-xl bg-orange-100/80 flex items-center justify-center font-bold text-orange-800 border-2 border-orange-200">
-              {currentUser?.nome ? currentUser.nome.charAt(0).toUpperCase() : 'U'}
-            </div>
-            <div className="min-w-0 flex-1">
-              <p className="text-sm font-semibold text-neutral-800 truncate">{currentUser?.nome}</p>
-              <span className={`inline-flex items-center mt-1 px-2.5 py-0.5 rounded-full text-[10px] font-bold ${
-                currentUser?.perfil === 'Administrador' 
-                  ? 'bg-emerald-100 text-emerald-800 border border-emerald-200' 
-                  : 'bg-indigo-100 text-indigo-800 border border-indigo-200'
-              }`}>
-                {currentUser?.perfil}
-              </span>
-            </div>
-          </div>
-        </div>
-
         {/* Navigation Links */}
         <nav className="flex-1 space-y-1.5 px-4 py-6 overflow-y-auto">
           {filteredMenuItems.map((item) => {

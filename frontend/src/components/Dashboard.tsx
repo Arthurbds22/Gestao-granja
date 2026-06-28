@@ -18,8 +18,7 @@ import {
   TrendingDown as TrendOut,
   Clock,
   CheckCircle2,
-  AlertOctagon,
-  CalendarDays
+  AlertOctagon
 } from 'lucide-react';
 
 export const Dashboard: React.FC = () => {
@@ -216,14 +215,6 @@ export const Dashboard: React.FC = () => {
             Bem-vindo ao sistema de controle integrado da <strong className="text-white">{propriedade.nome}</strong>. 
             Suas planilhas estão prontas e consolidadas para uso.
           </p>
-        </div>
-        
-        <div className="mt-4 md:mt-0 z-10 bg-white/10 backdrop-blur-md border border-white/15 px-4.5 py-3 rounded-xl flex items-center space-x-3.5 shadow-sm">
-          <CalendarDays className="h-5.5 w-5.5 text-amber-300" />
-          <div className="text-left">
-            <p className="text-[10px] text-emerald-200 uppercase font-bold tracking-wider leading-none">Data do Sistema</p>
-            <p className="text-sm font-bold mt-1 text-white">14 de Junho, 2026</p>
-          </div>
         </div>
       </div>
 

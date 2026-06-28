@@ -5,11 +5,11 @@
 
 import React, { useState } from 'react';
 import { useApp } from '../context/AppContext';
-import { ShieldCheck, User, Lock, ArrowRight, Eye, EyeOff } from 'lucide-react';
+import { User, Lock, ArrowRight, Eye, EyeOff } from 'lucide-react';
 import { BrandMark } from './BrandMark';
 
 export const Login: React.FC = () => {
-  const { login, usuarios } = useApp();
+  const { login } = useApp();
   const [email, setEmail] = useState('');
   const [senha, setSenha] = useState('');
   const [showPassword, setShowPassword] = useState(false);
@@ -17,12 +17,6 @@ export const Login: React.FC = () => {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     login(email, senha);
-  };
-
-  const handleQuickLogin = (emailVal: string, senhaVal: string) => {
-    setEmail(emailVal);
-    setSenha(senhaVal);
-    login(emailVal, senhaVal);
   };
 
   return (
@@ -98,42 +92,8 @@ export const Login: React.FC = () => {
               </button>
             </div>
           </form>
-
-          {/* Quick Access panel for faster reviewer validation */}
-          <div className="mt-8 border-t border-neutral-100 pt-6">
-            <h3 className="text-xs font-semibold text-neutral-500 uppercase tracking-wider text-center mb-4">
-              Acesso Rápido para Testes
-            </h3>
-            <div className="grid grid-cols-2 gap-3">
-              <button
-                id="quick-admin"
-                onClick={() => handleQuickLogin('admin@rural.com', 'admin')}
-                className="flex flex-col items-center justify-center p-3 border border-emerald-200/60 rounded-xl bg-emerald-50/20 hover:bg-emerald-50/50 transition group text-left"
-              >
-                <div className="flex items-center space-x-1.5 text-xs font-bold text-emerald-900 mb-1">
-                  <ShieldCheck className="h-3.5 w-3.5" />
-                  <span>Administrador</span>
-                </div>
-                <p className="text-[10px] text-neutral-500 font-mono">admin@rural.com</p>
-                <p className="text-[9px] text-neutral-400 mt-1">Controle total (CRUD)</p>
-              </button>
-
-              <button
-                id="quick-operator"
-                onClick={() => handleQuickLogin('operador@rural.com', '123')}
-                className="flex flex-col items-center justify-center p-3 border border-neutral-200 rounded-xl bg-neutral-50 hover:bg-neutral-100 transition group text-left"
-              >
-                <div className="flex items-center space-x-1.5 text-xs font-bold text-neutral-700 mb-1">
-                  <User className="h-3.5 w-3.5" />
-                  <span>Operador</span>
-                </div>
-                <p className="text-[10px] text-neutral-500 font-mono">operador@rural.com</p>
-                <p className="text-[9px] text-neutral-400 mt-1">Lançar e Ver (Sem Excluir)</p>
-              </button>
-            </div>
           </div>
         </div>
       </div>
-    </div>
   );
 };
