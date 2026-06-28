@@ -1,0 +1,117 @@
+{
+  "propriedade": {
+    "nome": "Granja Sonia Camatti",
+    "responsavel": "Sonia Camatti",
+    "tipo": "Avicultura de Corte (Frangos) & Pecuaria de Corte",
+    "cidade": "Chapeco",
+    "estado": "SC",
+    "telefone": "(49) 99887-6655",
+    "email": "soniacamatti.organico@gmail.com",
+    "observacoes": "Propriedade rural de agricultura familiar focada na excelencia produtiva, seguranca e sustentabilidade ambiental."
+  },
+  "usuarios": [
+    {
+      "id": "usr-1",
+      "nome": "Sonia Camatti",
+      "email": "admin@rural.com",
+      "senha": "admin",
+      "perfil": "Administrador"
+    },
+    {
+      "id": "usr-2",
+      "nome": "Joao Operador",
+      "email": "operador@rural.com",
+      "senha": "123",
+      "perfil": "Operador"
+    }
+  ],
+  "funcionarios": [
+    {
+      "id": "func-2",
+      "nome": "Maria Oliveira",
+      "telefone": "(49) 99133-4455",
+      "salario": 2850
+    },
+    {
+      "id": "func-3",
+      "nome": "Pedro Santos",
+      "telefone": "(49) 99144-5566",
+      "salario": 3500
+    }
+  ],
+  "movimentacoes": [
+    {
+      "tipo": "entrada",
+      "data": "2026-06-14",
+      "descricao": "venda de algo",
+      "categoria": "Insumos",
+      "origem": "Não especificado",
+      "valor": 2000,
+      "observacao": "",
+      "id": "mov-wim0jtd"
+    }
+  ],
+  "despesas": [],
+  "epis": [
+    {
+      "id": "epi-1",
+      "funcionario": "Joao da Silva",
+      "cargo": "Operador de Galpao",
+      "data": "2026-05-10",
+      "epiNome": "Luvas descartaveis",
+      "quantidade": 10,
+      "ca": "CA-18542",
+      "observacao": "Entregue pacote lacrado de luvas de protecao em nitrila.",
+      "confirmado": true,
+      "dataConfirmacao": "2026-05-10"
+    },
+    {
+      "id": "epi-2",
+      "funcionario": "Maria Oliveira",
+      "cargo": "Auxiliar de Sanidade",
+      "data": "2026-06-02",
+      "epiNome": "Respirador descartavel (Mascara PFF2)",
+      "quantidade": 5,
+      "ca": "CA-38944",
+      "observacao": "Mascaras para aplicacao recomendada de desinfeccao dos galpoes vazios.",
+      "confirmado": true,
+      "dataConfirmacao": "2026-06-02"
+    }
+  ],
+  "metas": [
+    {
+      "id": "met-1",
+      "titulo": "Buscar certificacoes na criacao de frango de corte",
+      "descricao": "Adaptar os galpoes e o cadastro documental aos criterios sanitarios de exportacao.",
+      "dataCriacao": "2026-01-10",
+      "prazo": "2026-12-15",
+      "periodo": "2º Semestre",
+      "responsavel": "Sonia Camatti",
+      "status": "Em andamento",
+      "acoes": [
+        {
+          "id": "act-1-1",
+          "descricao": "Revestimento lavavel nas calcadas do Galpao 2",
+          "prazo": "2026-08-30",
+          "status": "Concluída"
+        },
+        {
+          "id": "act-1-2",
+          "descricao": "Elaborar Manual de Procedimento Padrao de Higiene Operacional",
+          "prazo": "2026-09-15",
+          "status": "Em andamento"
+        }
+      ],
+      "observacao": "Certificacao importante para melhorar o premio por tonelada."
+    }
+  ],
+  "categorias": [
+    "Insumos",
+    "Salario",
+    "Seguro aviario",
+    "Manutencao",
+    "Venda",
+    "Receita",
+    "Outros"
+  ]
+}

@@ -1,0 +1,41 @@
+services:
+  mongo:
+    image: mongo:7
+    container_name: gestao-granja-mongo
+    restart: unless-stopped
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: gestao
+      MONGO_INITDB_ROOT_PASSWORD: gestao123
+    volumes:
+      - mongo-data:/data/db
+
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: gestao-granja-backend
+    restart: unless-stopped
+    environment:
+      PORT: 4000
+      FRONTEND_URL: http://localhost
+      MONGODB_URI: mongodb://gestao:gestao123@mongo:27017/gestao_granja?authSource=admin
+      MONGODB_DB: gestao_granja
+    depends_on:
+      - mongo
+    ports:
+      - "4000:4000"
+
+  frontend:
+    build:
+      context: frontend
+      args:
+        VITE_API_URL: /api
+    container_name: gestao-granja-frontend
+    restart: unless-stopped
+    depends_on:
+      - backend
+    ports:
+      - "8081:80"
+
+volumes:
+  mongo-data:
